@@ -269,7 +269,7 @@ I have a pretty cool configuration.
 [TPOPE]: https://tpo.pe/
 [PATHOGEN]: https://github.com/tpope/vim-pathogen
 [GITSUB1]: http://codingkilledthecat.wordpress.com/2012/04/28/why-your-company-shouldnt-use-git-submodules/
-[GITSUB2]: http://somethingsinistral.net/blog/git-submodules-are-probably-not-the-answer/
+[GITSUB2]: https://web.archive.org/web/20171101202911/http://somethingsinistral.net:80/blog/git-submodules-are-probably-not-the-answer/
 
 [AIRLINE]: https://github.com/bling/vim-airline
 [AIRLINEDEMO]: https://github.com/bling/vim-airline/wiki/screenshots/demo.gif
