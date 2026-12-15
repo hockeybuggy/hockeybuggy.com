@@ -273,7 +273,7 @@ I have a pretty cool configuration.
 
 [AIRLINE]: https://github.com/bling/vim-airline
 [AIRLINEDEMO]: https://github.com/bling/vim-airline/wiki/screenshots/demo.gif
-[SPELLFILE]: https://raw.githubusercontent.com/hockeybuggy/dotfiles/master/vim/spell/en.utf-8.add
+[SPELLFILE]: https://raw.githubusercontent.com/hockeybuggy/dotfiles/533ddd69f50f7ac16d37a79fc0ae347a44abf754/vim/spell/en.utf-8.add
 
 [Z]: https://github.com/rupa/z
 
